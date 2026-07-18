@@ -17,3 +17,10 @@ ucimlrepo
 #   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
 torch
 torchvision
+
+# NLP (Track 08)
+nltk
+# gensim  -- NOTE: no prebuilt wheel for Python 3.14 at time of writing (C-extension build
+#              fails). Word2Vec is implemented from scratch with PyTorch instead (see
+#              08-track1-nlp/07_word2vec_from_scratch.ipynb). Try re-adding gensim once a
+#              compatible wheel is released, or on Python <=3.12.
