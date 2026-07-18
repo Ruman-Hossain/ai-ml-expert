@@ -186,7 +186,52 @@ Small datasets (Titanic, Iris, SMS Spam Collection, etc.) are committed under ea
 
 ## Setup
 
+### 1. Create a virtual environment (one-time, from the repo root)
+
+```bash
+python -m venv .venv
+```
+
+### 2. Activate it (every time you start a new terminal session)
+
+| Shell | Command |
+|---|---|
+| PowerShell | `.venv\Scripts\Activate.ps1` |
+| Command Prompt (cmd.exe) | `.venv\Scripts\activate.bat` |
+| Git Bash | `source .venv/Scripts/activate` |
+| macOS / Linux | `source .venv/bin/activate` |
+
+You'll know it worked when your prompt shows `(.venv)` at the start of the line.
+
+> **PowerShell blocking the script?** If you see "running scripts is disabled on this system," run this once to allow local scripts for your user, then retry:
+> ```powershell
+> Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+> ```
+
+### 3. Install all dependencies (one-time per environment)
+
 ```bash
 pip install -r requirements.txt
+```
+
+This installs everything needed across **every** module — PyTorch, LangChain, sentence-transformers, Streamlit/Gradio, etc. You don't need to reinstall anything when moving between module folders.
+
+Two things aren't pip-installable and need separate one-time setup — only required for [Track 1: Generative AI](10-track1-generative-ai/README.md):
+- **Ollama** (local LLMs) — install from [ollama.com](https://ollama.com), then `ollama pull qwen2.5:0.5b` and `ollama pull smollm2:135m`
+- **Gemini API key** — copy `.env.example` to `.env` and fill in your key from [aistudio.google.com/apikey](https://aistudio.google.com/apikey)
+
+### 4. Run any module's notebooks
+
+With the virtual environment still active:
+
+```bash
 jupyter notebook
+```
+
+This opens Jupyter in your browser at the repo root. Navigate into any module folder (e.g. `00-mathematics-for-ml/`) and open a notebook — each module folder also has its own `README.md` with module-specific setup notes where relevant.
+
+### 5. Deactivate when done
+
+```bash
+deactivate
 ```
