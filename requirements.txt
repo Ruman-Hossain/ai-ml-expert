@@ -1,0 +1,13 @@
+# Core (Phases 00-05)
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+sympy
+scikit-learn
+jupyter
+notebook
+nbclient
+openpyxl
+ucimlrepo
