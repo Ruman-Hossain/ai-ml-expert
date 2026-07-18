@@ -1,0 +1,417 @@
+lesion_id,image_id,dx,dx_type,age,sex,localization,dataset
+HAM_0004522,ISIC_0028381,akiec,histo,55.0,female,neck,rosendahl
+HAM_0005356,ISIC_0028854,akiec,histo,60.0,male,face,rosendahl
+HAM_0001023,ISIC_0026468,akiec,histo,50.0,male,hand,rosendahl
+HAM_0007601,ISIC_0027447,akiec,histo,65.0,male,upper extremity,rosendahl
+HAM_0000832,ISIC_0028763,akiec,histo,85.0,male,upper extremity,rosendahl
+HAM_0004012,ISIC_0025831,akiec,histo,65.0,female,face,rosendahl
+HAM_0003123,ISIC_0028816,akiec,histo,60.0,male,face,rosendahl
+HAM_0000552,ISIC_0028872,akiec,histo,55.0,male,lower extremity,rosendahl
+HAM_0004992,ISIC_0026132,akiec,histo,70.0,male,chest,rosendahl
+HAM_0005459,ISIC_0029268,akiec,histo,85.0,male,upper extremity,rosendahl
+HAM_0005480,ISIC_0025992,akiec,histo,65.0,male,face,rosendahl
+HAM_0005705,ISIC_0024654,akiec,histo,75.0,female,lower extremity,vidir_modern
+HAM_0005924,ISIC_0025196,akiec,histo,80.0,female,upper extremity,rosendahl
+HAM_0004384,ISIC_0029025,akiec,histo,70.0,male,face,rosendahl
+HAM_0005389,ISIC_0024372,akiec,histo,70.0,male,lower extremity,rosendahl
+HAM_0005310,ISIC_0027231,akiec,histo,85.0,male,back,rosendahl
+HAM_0002261,ISIC_0025808,akiec,histo,50.0,male,back,rosendahl
+HAM_0005413,ISIC_0028132,akiec,histo,80.0,female,face,rosendahl
+HAM_0003262,ISIC_0026212,akiec,histo,45.0,male,face,rosendahl
+HAM_0005505,ISIC_0026522,akiec,histo,50.0,male,upper extremity,rosendahl
+HAM_0004034,ISIC_0027829,akiec,histo,55.0,female,face,rosendahl
+HAM_0000909,ISIC_0026981,akiec,histo,55.0,male,lower extremity,rosendahl
+HAM_0007622,ISIC_0027562,akiec,histo,60.0,female,face,rosendahl
+HAM_0005958,ISIC_0027577,akiec,histo,55.0,male,face,rosendahl
+HAM_0002745,ISIC_0024562,akiec,histo,75.0,male,chest,rosendahl
+HAM_0006180,ISIC_0026905,akiec,histo,70.0,male,upper extremity,rosendahl
+HAM_0000456,ISIC_0026466,akiec,histo,65.0,female,upper extremity,rosendahl
+HAM_0004376,ISIC_0024843,akiec,histo,70.0,female,face,rosendahl
+HAM_0001520,ISIC_0027294,akiec,histo,75.0,female,lower extremity,rosendahl
+HAM_0000005,ISIC_0025577,akiec,histo,75.0,female,lower extremity,rosendahl
+HAM_0003380,ISIC_0027343,akiec,histo,75.0,female,lower extremity,rosendahl
+HAM_0005505,ISIC_0024450,akiec,histo,50.0,male,upper extremity,rosendahl
+HAM_0001004,ISIC_0024923,akiec,histo,75.0,female,lower extremity,rosendahl
+HAM_0002551,ISIC_0024539,akiec,histo,70.0,male,face,rosendahl
+HAM_0005027,ISIC_0026138,akiec,histo,85.0,female,back,rosendahl
+HAM_0001258,ISIC_0025331,akiec,histo,80.0,male,face,rosendahl
+HAM_0004462,ISIC_0027334,akiec,histo,45.0,male,trunk,vidir_modern
+HAM_0006434,ISIC_0028314,akiec,histo,60.0,male,lower extremity,rosendahl
+HAM_0005264,ISIC_0024946,akiec,histo,45.0,male,back,rosendahl
+HAM_0002472,ISIC_0025696,akiec,histo,60.0,male,face,rosendahl
+HAM_0002343,ISIC_0028158,akiec,histo,70.0,female,back,rosendahl
+HAM_0005354,ISIC_0026625,akiec,histo,60.0,male,face,rosendahl
+HAM_0006524,ISIC_0024763,akiec,histo,65.0,male,ear,rosendahl
+HAM_0002646,ISIC_0028558,akiec,histo,75.0,male,face,rosendahl
+HAM_0004899,ISIC_0027930,akiec,histo,60.0,male,scalp,rosendahl
+HAM_0003195,ISIC_0026319,akiec,histo,80.0,male,chest,rosendahl
+HAM_0007349,ISIC_0027184,akiec,histo,60.0,male,back,rosendahl
+HAM_0006560,ISIC_0026729,akiec,histo,50.0,male,face,rosendahl
+HAM_0005020,ISIC_0026626,akiec,histo,65.0,female,face,rosendahl
+HAM_0005480,ISIC_0026149,akiec,histo,65.0,male,face,rosendahl
+HAM_0003939,ISIC_0027172,akiec,histo,75.0,male,face,rosendahl
+HAM_0001903,ISIC_0026984,akiec,histo,50.0,male,face,rosendahl
+HAM_0005282,ISIC_0025178,akiec,histo,65.0,male,lower extremity,rosendahl
+HAM_0006560,ISIC_0028063,akiec,histo,50.0,male,face,rosendahl
+HAM_0005448,ISIC_0024707,akiec,histo,60.0,male,face,rosendahl
+HAM_0006220,ISIC_0028517,akiec,histo,60.0,male,upper extremity,rosendahl
+HAM_0001593,ISIC_0028941,akiec,histo,70.0,female,face,rosendahl
+HAM_0004060,ISIC_0029210,akiec,histo,40.0,male,face,rosendahl
+HAM_0003910,ISIC_0026194,akiec,histo,30.0,male,face,rosendahl
+HAM_0000498,ISIC_0029067,akiec,histo,65.0,male,upper extremity,rosendahl
+HAM_0004624,ISIC_0028329,bcc,histo,80.0,female,upper extremity,rosendahl
+HAM_0000504,ISIC_0025971,bcc,histo,45.0,male,back,rosendahl
+HAM_0000457,ISIC_0026855,bcc,histo,70.0,female,chest,rosendahl
+HAM_0002666,ISIC_0024564,bcc,histo,65.0,male,upper extremity,rosendahl
+HAM_0007428,ISIC_0028106,bcc,histo,75.0,female,face,vidir_modern
+HAM_0002934,ISIC_0025031,bcc,histo,60.0,male,abdomen,rosendahl
+HAM_0005304,ISIC_0026056,bcc,histo,80.0,male,face,rosendahl
+HAM_0005981,ISIC_0027371,bcc,histo,65.0,male,face,rosendahl
+HAM_0001711,ISIC_0028677,bcc,histo,70.0,male,upper extremity,rosendahl
+HAM_0002397,ISIC_0029192,bcc,histo,85.0,female,neck,vidir_modern
+HAM_0004536,ISIC_0025644,bcc,histo,40.0,female,back,vidir_modern
+HAM_0006572,ISIC_0026091,bcc,histo,75.0,male,back,vidir_modern
+HAM_0007139,ISIC_0028577,bcc,histo,65.0,female,lower extremity,rosendahl
+HAM_0002998,ISIC_0028928,bcc,histo,55.0,female,lower extremity,rosendahl
+HAM_0005617,ISIC_0027546,bcc,histo,65.0,male,back,rosendahl
+HAM_0003981,ISIC_0025731,bcc,histo,65.0,male,trunk,vidir_modern
+HAM_0001884,ISIC_0025718,bcc,histo,70.0,male,back,vidir_modern
+HAM_0000504,ISIC_0026716,bcc,histo,45.0,male,back,rosendahl
+HAM_0002312,ISIC_0025650,bcc,histo,70.0,male,face,rosendahl
+HAM_0002021,ISIC_0027057,bcc,histo,65.0,female,upper extremity,vidir_modern
+HAM_0004970,ISIC_0026593,bcc,histo,85.0,female,face,vidir_modern
+HAM_0005721,ISIC_0027525,bcc,histo,75.0,male,lower extremity,rosendahl
+HAM_0001713,ISIC_0028671,bcc,histo,55.0,male,back,rosendahl
+HAM_0004940,ISIC_0028084,bcc,histo,80.0,male,back,rosendahl
+HAM_0000655,ISIC_0027175,bcc,histo,70.0,female,neck,rosendahl
+HAM_0005971,ISIC_0024452,bcc,histo,40.0,male,back,rosendahl
+HAM_0000953,ISIC_0026213,bcc,histo,70.0,male,chest,rosendahl
+HAM_0002134,ISIC_0024431,bcc,histo,45.0,male,face,vidir_modern
+HAM_0000451,ISIC_0029123,bcc,histo,80.0,male,back,rosendahl
+HAM_0001528,ISIC_0025601,bcc,histo,40.0,female,back,rosendahl
+HAM_0005933,ISIC_0024634,bcc,histo,80.0,female,back,rosendahl
+HAM_0001693,ISIC_0026995,bcc,histo,80.0,male,lower extremity,rosendahl
+HAM_0005058,ISIC_0026324,bcc,histo,85.0,female,face,vidir_modern
+HAM_0004511,ISIC_0024590,bcc,histo,80.0,male,back,rosendahl
+HAM_0007313,ISIC_0025299,bcc,histo,70.0,male,back,rosendahl
+HAM_0000953,ISIC_0026442,bcc,histo,70.0,male,chest,rosendahl
+HAM_0000719,ISIC_0027915,bcc,histo,80.0,male,abdomen,rosendahl
+HAM_0005058,ISIC_0025700,bcc,histo,85.0,female,face,vidir_modern
+HAM_0002611,ISIC_0026192,bcc,histo,70.0,male,back,rosendahl
+HAM_0001907,ISIC_0025513,bcc,histo,40.0,male,back,vidir_modern
+HAM_0003429,ISIC_0028807,bcc,histo,70.0,male,back,vidir_modern
+HAM_0004365,ISIC_0028719,bcc,histo,80.0,male,face,rosendahl
+HAM_0007497,ISIC_0026829,bcc,histo,60.0,female,back,rosendahl
+HAM_0004940,ISIC_0026970,bcc,histo,80.0,male,back,rosendahl
+HAM_0007002,ISIC_0027433,bcc,histo,80.0,male,face,vidir_modern
+HAM_0004880,ISIC_0028583,bcc,histo,65.0,male,back,rosendahl
+HAM_0003198,ISIC_0027759,bcc,histo,60.0,female,back,rosendahl
+HAM_0001415,ISIC_0025019,bcc,histo,65.0,male,chest,rosendahl
+HAM_0003429,ISIC_0024673,bcc,histo,70.0,male,back,vidir_modern
+HAM_0004388,ISIC_0027135,bcc,histo,60.0,male,back,rosendahl
+HAM_0002167,ISIC_0026952,bcc,histo,55.0,male,back,rosendahl
+HAM_0001390,ISIC_0024411,bcc,histo,75.0,male,face,vidir_modern
+HAM_0002818,ISIC_0028570,bcc,histo,85.0,female,back,rosendahl
+HAM_0003186,ISIC_0027297,bcc,histo,70.0,male,face,vidir_modern
+HAM_0000065,ISIC_0028085,bcc,histo,50.0,female,abdomen,vidir_modern
+HAM_0006386,ISIC_0029035,bcc,histo,70.0,male,face,rosendahl
+HAM_0000987,ISIC_0027722,bcc,histo,70.0,male,back,rosendahl
+HAM_0001666,ISIC_0026668,bcc,histo,70.0,female,upper extremity,rosendahl
+HAM_0000195,ISIC_0028495,bcc,histo,50.0,female,back,vidir_modern
+HAM_0007313,ISIC_0028739,bcc,histo,70.0,male,back,rosendahl
+HAM_0007027,ISIC_0026967,bkl,consensus,75.0,female,back,vidir_molemax
+HAM_0002034,ISIC_0027954,bkl,consensus,5.0,male,abdomen,vidir_molemax
+HAM_0002879,ISIC_0025693,bkl,histo,80.0,male,scalp,rosendahl
+HAM_0007393,ISIC_0024850,bkl,consensus,55.0,female,face,vidir_molemax
+HAM_0002462,ISIC_0025005,bkl,consensus,70.0,male,face,vidir_modern
+HAM_0006531,ISIC_0027681,bkl,histo,85.0,male,face,rosendahl
+HAM_0000299,ISIC_0024471,bkl,histo,55.0,male,upper extremity,rosendahl
+HAM_0002355,ISIC_0029202,bkl,consensus,35.0,male,abdomen,vidir_molemax
+HAM_0002193,ISIC_0027392,bkl,histo,85.0,male,upper extremity,rosendahl
+HAM_0005790,ISIC_0024547,bkl,histo,65.0,male,back,rosendahl
+HAM_0006128,ISIC_0028701,bkl,histo,55.0,female,lower extremity,rosendahl
+HAM_0000933,ISIC_0024358,bkl,histo,60.0,female,back,rosendahl
+HAM_0001938,ISIC_0026245,bkl,histo,45.0,female,lower extremity,rosendahl
+HAM_0006563,ISIC_0026477,bkl,histo,50.0,female,lower extremity,rosendahl
+HAM_0002903,ISIC_0024774,bkl,confocal,35.0,female,face,vidir_modern
+HAM_0005022,ISIC_0027367,bkl,histo,70.0,female,lower extremity,rosendahl
+HAM_0005082,ISIC_0026843,bkl,histo,65.0,female,lower extremity,rosendahl
+HAM_0003187,ISIC_0025526,bkl,consensus,60.0,male,face,vidir_modern
+HAM_0001443,ISIC_0025804,bkl,consensus,50.0,male,lower extremity,vidir_molemax
+HAM_0000884,ISIC_0026728,bkl,histo,65.0,male,upper extremity,rosendahl
+HAM_0000844,ISIC_0024773,bkl,histo,70.0,male,lower extremity,rosendahl
+HAM_0002316,ISIC_0029217,bkl,histo,35.0,male,face,rosendahl
+HAM_0003840,ISIC_0027801,bkl,histo,55.0,female,face,rosendahl
+HAM_0005335,ISIC_0025627,bkl,histo,40.0,male,upper extremity,rosendahl
+HAM_0000835,ISIC_0026530,bkl,confocal,55.0,female,face,vidir_modern
+HAM_0000110,ISIC_0025703,bkl,histo,70.0,male,back,rosendahl
+HAM_0004234,ISIC_0025984,bkl,histo,85.0,female,chest,vidir_modern
+HAM_0001362,ISIC_0025838,bkl,histo,75.0,male,chest,rosendahl
+HAM_0005146,ISIC_0026526,bkl,histo,60.0,male,face,rosendahl
+HAM_0005335,ISIC_0028389,bkl,histo,40.0,male,upper extremity,rosendahl
+HAM_0000974,ISIC_0026262,bkl,consensus,60.0,female,lower extremity,vidir_molemax
+HAM_0003265,ISIC_0025180,bkl,histo,35.0,female,chest,vidir_modern
+HAM_0002761,ISIC_0029068,bkl,histo,60.0,male,face,vidir_modern
+HAM_0006325,ISIC_0027739,bkl,histo,50.0,male,lower extremity,rosendahl
+HAM_0003582,ISIC_0027332,bkl,consensus,70.0,female,trunk,vidir_molemax
+HAM_0006772,ISIC_0026135,bkl,consensus,75.0,female,trunk,vidir_molemax
+HAM_0000113,ISIC_0027989,bkl,histo,75.0,female,hand,vienna_dias
+HAM_0001562,ISIC_0027713,bkl,histo,80.0,male,face,rosendahl
+HAM_0002933,ISIC_0027287,bkl,histo,55.0,female,chest,rosendahl
+HAM_0002722,ISIC_0027991,bkl,histo,55.0,male,back,rosendahl
+HAM_0006732,ISIC_0024336,bkl,histo,50.0,female,lower extremity,rosendahl
+HAM_0002903,ISIC_0027737,bkl,confocal,35.0,female,face,vidir_modern
+HAM_0004690,ISIC_0027374,bkl,histo,70.0,female,back,rosendahl
+HAM_0004660,ISIC_0027504,bkl,histo,80.0,male,scalp,rosendahl
+HAM_0007010,ISIC_0025419,bkl,histo,40.0,male,trunk,vidir_modern
+HAM_0003007,ISIC_0028080,bkl,histo,40.0,female,abdomen,vidir_modern
+HAM_0007219,ISIC_0029227,bkl,consensus,70.0,male,hand,vidir_molemax
+HAM_0001515,ISIC_0028842,bkl,histo,70.0,male,face,rosendahl
+HAM_0004832,ISIC_0024709,bkl,histo,65.0,female,hand,rosendahl
+HAM_0004373,ISIC_0029014,bkl,histo,70.0,female,face,vienna_dias
+HAM_0000245,ISIC_0027454,bkl,histo,75.0,female,back,rosendahl
+HAM_0000959,ISIC_0029288,bkl,histo,75.0,female,face,vidir_modern
+HAM_0002005,ISIC_0026556,bkl,consensus,70.0,female,back,vidir_molemax
+HAM_0001608,ISIC_0028792,bkl,histo,65.0,male,face,rosendahl
+HAM_0002730,ISIC_0026769,bkl,histo,80.0,male,scalp,vidir_modern
+HAM_0001597,ISIC_0026265,bkl,histo,50.0,male,back,rosendahl
+HAM_0007604,ISIC_0027027,bkl,consensus,70.0,female,trunk,vidir_molemax
+HAM_0004422,ISIC_0027239,bkl,histo,70.0,female,upper extremity,rosendahl
+HAM_0001605,ISIC_0028881,bkl,histo,75.0,male,upper extremity,rosendahl
+HAM_0004274,ISIC_0025842,bkl,histo,60.0,female,neck,rosendahl
+HAM_0005276,ISIC_0027008,df,histo,75.0,male,back,vidir_modern
+HAM_0007051,ISIC_0025668,df,histo,65.0,male,upper extremity,vidir_modern
+HAM_0002960,ISIC_0024994,df,consensus,40.0,female,lower extremity,vidir_molemax
+HAM_0004960,ISIC_0027876,df,histo,65.0,female,lower extremity,rosendahl
+HAM_0003110,ISIC_0026789,df,histo,65.0,male,lower extremity,rosendahl
+HAM_0005918,ISIC_0029177,df,consensus,35.0,female,lower extremity,vidir_molemax
+HAM_0005983,ISIC_0025594,df,consensus,65.0,female,lower extremity,vidir_molemax
+HAM_0000827,ISIC_0025223,df,consensus,60.0,male,upper extremity,vidir_modern
+HAM_0000024,ISIC_0027141,df,consensus,45.0,female,lower extremity,vidir_molemax
+HAM_0004036,ISIC_0027648,df,histo,55.0,male,upper extremity,rosendahl
+HAM_0002153,ISIC_0029297,df,consensus,40.0,female,lower extremity,vidir_molemax
+HAM_0001164,ISIC_0027118,df,histo,50.0,female,upper extremity,vidir_modern
+HAM_0000902,ISIC_0027745,df,consensus,50.0,female,lower extremity,vidir_molemax
+HAM_0006188,ISIC_0027188,df,consensus,40.0,male,lower extremity,vidir_modern
+HAM_0004317,ISIC_0029039,df,histo,50.0,female,lower extremity,rosendahl
+HAM_0007227,ISIC_0024973,df,histo,75.0,male,lower extremity,rosendahl
+HAM_0004756,ISIC_0029248,df,histo,55.0,male,lower extremity,vienna_dias
+HAM_0005684,ISIC_0027613,df,histo,75.0,female,lower extremity,vidir_modern
+HAM_0005529,ISIC_0025980,df,consensus,55.0,female,lower extremity,vidir_molemax
+HAM_0002450,ISIC_0024318,df,consensus,65.0,female,lower extremity,vidir_modern
+HAM_0002848,ISIC_0027598,df,consensus,60.0,female,lower extremity,vidir_molemax
+HAM_0004065,ISIC_0026629,df,consensus,65.0,female,lower extremity,vidir_molemax
+HAM_0007569,ISIC_0025373,df,consensus,35.0,female,lower extremity,vidir_molemax
+HAM_0002706,ISIC_0025954,df,histo,40.0,male,lower extremity,rosendahl
+HAM_0004317,ISIC_0025504,df,histo,50.0,female,lower extremity,rosendahl
+HAM_0004371,ISIC_0027626,df,histo,45.0,female,upper extremity,rosendahl
+HAM_0005663,ISIC_0026417,df,consensus,30.0,male,lower extremity,vidir_modern
+HAM_0003487,ISIC_0024845,df,consensus,40.0,male,lower extremity,vidir_modern
+HAM_0001841,ISIC_0025771,df,consensus,35.0,female,lower extremity,vidir_molemax
+HAM_0000049,ISIC_0029130,df,consensus,70.0,male,lower extremity,vidir_molemax
+HAM_0005663,ISIC_0028735,df,consensus,30.0,male,lower extremity,vidir_modern
+HAM_0004036,ISIC_0027107,df,histo,55.0,male,upper extremity,rosendahl
+HAM_0003597,ISIC_0027488,df,consensus,45.0,male,lower extremity,vidir_modern
+HAM_0002871,ISIC_0027044,df,consensus,35.0,female,lower extremity,vidir_molemax
+HAM_0004648,ISIC_0025911,df,consensus,65.0,female,lower extremity,vidir_molemax
+HAM_0006188,ISIC_0024330,df,consensus,40.0,male,lower extremity,vidir_modern
+HAM_0002463,ISIC_0029052,df,consensus,75.0,female,lower extremity,vidir_molemax
+HAM_0005276,ISIC_0028790,df,histo,75.0,male,back,vidir_modern
+HAM_0001177,ISIC_0025154,df,histo,55.0,male,upper extremity,rosendahl
+HAM_0004103,ISIC_0028880,df,histo,55.0,male,lower extremity,vidir_modern
+HAM_0004496,ISIC_0028651,df,consensus,55.0,female,lower extremity,vidir_molemax
+HAM_0006787,ISIC_0026471,df,consensus,60.0,male,lower extremity,vidir_molemax
+HAM_0005330,ISIC_0024553,df,consensus,50.0,female,upper extremity,vidir_molemax
+HAM_0007418,ISIC_0026313,df,consensus,50.0,male,lower extremity,vidir_modern
+HAM_0005112,ISIC_0024386,df,consensus,40.0,female,lower extremity,vidir_molemax
+HAM_0004036,ISIC_0027727,df,histo,55.0,male,upper extremity,rosendahl
+HAM_0005362,ISIC_0025622,df,consensus,50.0,male,lower extremity,vidir_modern
+HAM_0003110,ISIC_0026473,df,histo,65.0,male,lower extremity,rosendahl
+HAM_0007129,ISIC_0027216,df,consensus,60.0,female,lower extremity,vidir_molemax
+HAM_0005861,ISIC_0028346,df,histo,65.0,female,lower extremity,rosendahl
+HAM_0007421,ISIC_0025302,df,histo,60.0,female,lower extremity,rosendahl
+HAM_0002129,ISIC_0025903,df,consensus,60.0,male,abdomen,vidir_molemax
+HAM_0000720,ISIC_0028926,df,histo,65.0,male,upper extremity,rosendahl
+HAM_0002450,ISIC_0024396,df,consensus,65.0,female,lower extremity,vidir_modern
+HAM_0000757,ISIC_0025314,df,consensus,35.0,female,lower extremity,vidir_molemax
+HAM_0006816,ISIC_0026254,df,consensus,45.0,male,lower extremity,vidir_molemax
+HAM_0002523,ISIC_0024516,mel,histo,40.0,male,back,rosendahl
+HAM_0003212,ISIC_0024767,mel,histo,80.0,male,back,vidir_modern
+HAM_0000062,ISIC_0028878,mel,histo,55.0,male,back,rosendahl
+HAM_0004171,ISIC_0024644,mel,histo,85.0,female,lower extremity,rosendahl
+HAM_0006423,ISIC_0028685,mel,histo,55.0,male,back,rosendahl
+HAM_0006037,ISIC_0026571,mel,histo,40.0,female,chest,rosendahl
+HAM_0000320,ISIC_0026916,mel,histo,55.0,male,back,rosendahl
+HAM_0004483,ISIC_0027487,mel,histo,35.0,female,lower extremity,vidir_modern
+HAM_0006137,ISIC_0026738,mel,histo,85.0,female,face,rosendahl
+HAM_0006899,ISIC_0025550,mel,histo,80.0,female,lower extremity,rosendahl
+HAM_0004354,ISIC_0028773,mel,histo,70.0,male,abdomen,rosendahl
+HAM_0004265,ISIC_0026296,mel,histo,45.0,male,unknown,vidir_modern
+HAM_0001910,ISIC_0024739,mel,histo,55.0,male,upper extremity,rosendahl
+HAM_0005909,ISIC_0026045,mel,histo,65.0,male,upper extremity,rosendahl
+HAM_0001729,ISIC_0024537,mel,histo,85.0,male,upper extremity,vidir_modern
+HAM_0004265,ISIC_0025018,mel,histo,45.0,male,unknown,vidir_modern
+HAM_0004047,ISIC_0025500,mel,histo,55.0,female,upper extremity,rosendahl
+HAM_0004980,ISIC_0029017,mel,histo,45.0,female,back,vidir_modern
+HAM_0001284,ISIC_0024972,mel,histo,75.0,female,ear,vidir_modern
+HAM_0004428,ISIC_0026420,mel,histo,80.0,male,upper extremity,rosendahl
+HAM_0002143,ISIC_0025451,mel,histo,25.0,female,foot,rosendahl
+HAM_0007498,ISIC_0028156,mel,histo,55.0,male,upper extremity,rosendahl
+HAM_0007390,ISIC_0027043,mel,histo,50.0,male,abdomen,vidir_modern
+HAM_0005724,ISIC_0024805,mel,histo,75.0,male,upper extremity,rosendahl
+HAM_0007073,ISIC_0025035,mel,histo,70.0,female,lower extremity,vidir_modern
+HAM_0002493,ISIC_0024323,mel,histo,50.0,male,lower extremity,rosendahl
+HAM_0005588,ISIC_0026458,mel,histo,80.0,female,lower extremity,vidir_modern
+HAM_0003885,ISIC_0027560,mel,histo,25.0,female,face,rosendahl
+HAM_0007031,ISIC_0025616,mel,histo,70.0,female,upper extremity,rosendahl
+HAM_0004579,ISIC_0025603,mel,histo,75.0,male,trunk,vidir_modern
+HAM_0005403,ISIC_0026086,mel,histo,55.0,male,upper extremity,vidir_modern
+HAM_0004642,ISIC_0025121,mel,histo,50.0,female,upper extremity,vienna_dias
+HAM_0006896,ISIC_0024911,mel,histo,45.0,female,back,vidir_modern
+HAM_0007293,ISIC_0026735,mel,histo,85.0,female,face,rosendahl
+HAM_0000059,ISIC_0027033,mel,histo,85.0,male,face,vidir_modern
+HAM_0000903,ISIC_0024702,mel,histo,60.0,male,back,vidir_modern
+HAM_0001378,ISIC_0025313,mel,histo,35.0,female,lower extremity,vienna_dias
+HAM_0000871,ISIC_0026506,mel,histo,40.0,female,trunk,vidir_molemax
+HAM_0004813,ISIC_0027063,mel,histo,80.0,male,abdomen,vidir_modern
+HAM_0002391,ISIC_0027260,mel,histo,70.0,male,upper extremity,vidir_modern
+HAM_0002772,ISIC_0026897,mel,histo,75.0,male,back,rosendahl
+HAM_0000952,ISIC_0024546,mel,histo,80.0,female,lower extremity,rosendahl
+HAM_0002079,ISIC_0029146,mel,histo,65.0,male,face,rosendahl
+HAM_0001202,ISIC_0028022,mel,histo,70.0,female,upper extremity,vidir_modern
+HAM_0007272,ISIC_0024756,mel,histo,60.0,male,lower extremity,rosendahl
+HAM_0002011,ISIC_0024729,mel,histo,55.0,female,lower extremity,vidir_modern
+HAM_0001729,ISIC_0028325,mel,histo,85.0,male,upper extremity,vidir_modern
+HAM_0004354,ISIC_0026877,mel,histo,70.0,male,abdomen,rosendahl
+HAM_0003212,ISIC_0028519,mel,histo,80.0,male,back,vidir_modern
+HAM_0006497,ISIC_0027302,mel,histo,35.0,female,lower extremity,rosendahl
+HAM_0004878,ISIC_0026802,mel,histo,85.0,male,back,rosendahl
+HAM_0001747,ISIC_0028361,mel,histo,45.0,male,back,vidir_modern
+HAM_0001272,ISIC_0029265,mel,histo,85.0,male,upper extremity,vidir_modern
+HAM_0000075,ISIC_0025651,mel,histo,70.0,male,back,rosendahl
+HAM_0000871,ISIC_0025964,mel,histo,40.0,female,chest,vidir_modern
+HAM_0003558,ISIC_0025303,mel,histo,55.0,male,back,vidir_modern
+HAM_0006965,ISIC_0026475,mel,histo,40.0,female,back,rosendahl
+HAM_0002375,ISIC_0024940,mel,histo,80.0,male,neck,rosendahl
+HAM_0001353,ISIC_0024886,mel,histo,55.0,female,face,vidir_modern
+HAM_0001105,ISIC_0025592,mel,histo,55.0,female,lower extremity,vidir_modern
+HAM_0003855,ISIC_0028801,nv,follow_up,50.0,male,abdomen,vidir_molemax
+HAM_0005369,ISIC_0026799,nv,follow_up,45.0,male,trunk,vidir_molemax
+HAM_0007030,ISIC_0026711,nv,histo,50.0,male,chest,rosendahl
+HAM_0001936,ISIC_0024704,nv,histo,80.0,female,lower extremity,rosendahl
+HAM_0003870,ISIC_0024852,nv,follow_up,70.0,male,trunk,vidir_molemax
+HAM_0004924,ISIC_0027040,nv,histo,,female,trunk,vidir_molemax
+HAM_0005827,ISIC_0026119,nv,follow_up,60.0,female,abdomen,vidir_molemax
+HAM_0003518,ISIC_0025498,nv,follow_up,30.0,male,trunk,vidir_molemax
+HAM_0001260,ISIC_0024421,nv,follow_up,35.0,male,lower extremity,vidir_molemax
+HAM_0007300,ISIC_0025158,nv,histo,45.0,male,abdomen,vidir_modern
+HAM_0007599,ISIC_0029255,nv,follow_up,55.0,female,trunk,vidir_molemax
+HAM_0000629,ISIC_0029008,nv,follow_up,45.0,male,abdomen,vidir_molemax
+HAM_0002133,ISIC_0027885,nv,follow_up,35.0,female,lower extremity,vidir_molemax
+HAM_0004220,ISIC_0027787,nv,follow_up,40.0,male,abdomen,vidir_molemax
+HAM_0001494,ISIC_0026621,nv,follow_up,45.0,female,abdomen,vidir_molemax
+HAM_0000698,ISIC_0027431,nv,consensus,,male,foot,vidir_modern
+HAM_0004535,ISIC_0024364,nv,follow_up,45.0,male,upper extremity,vidir_molemax
+HAM_0006493,ISIC_0024950,nv,follow_up,45.0,female,back,vidir_molemax
+HAM_0001193,ISIC_0029125,nv,follow_up,55.0,female,lower extremity,vidir_molemax
+HAM_0002748,ISIC_0028289,nv,follow_up,45.0,female,lower extremity,vidir_molemax
+HAM_0005531,ISIC_0028477,nv,consensus,45.0,male,lower extremity,vidir_modern
+HAM_0006008,ISIC_0028342,nv,follow_up,35.0,female,lower extremity,vidir_molemax
+HAM_0004119,ISIC_0025015,nv,follow_up,40.0,female,trunk,vidir_molemax
+HAM_0003654,ISIC_0026283,nv,follow_up,50.0,female,trunk,vidir_molemax
+HAM_0002025,ISIC_0025169,nv,histo,5.0,male,scalp,rosendahl
+HAM_0004554,ISIC_0026065,nv,follow_up,65.0,male,trunk,vidir_molemax
+HAM_0003960,ISIC_0026256,nv,follow_up,45.0,male,back,vidir_molemax
+HAM_0007268,ISIC_0028600,nv,histo,65.0,female,abdomen,rosendahl
+HAM_0005447,ISIC_0027427,nv,histo,70.0,male,back,vidir_modern
+HAM_0002321,ISIC_0029015,nv,follow_up,45.0,male,back,vidir_molemax
+HAM_0000509,ISIC_0026027,nv,histo,50.0,female,lower extremity,vienna_dias
+HAM_0004740,ISIC_0024992,nv,follow_up,40.0,male,abdomen,vidir_molemax
+HAM_0005138,ISIC_0027207,nv,follow_up,45.0,female,trunk,vidir_molemax
+HAM_0006458,ISIC_0029221,nv,histo,80.0,male,back,rosendahl
+HAM_0001639,ISIC_0026160,nv,follow_up,55.0,female,trunk,vidir_molemax
+HAM_0003747,ISIC_0026582,nv,follow_up,50.0,male,trunk,vidir_molemax
+HAM_0005218,ISIC_0028939,nv,follow_up,55.0,female,lower extremity,vidir_molemax
+HAM_0003992,ISIC_0028821,nv,follow_up,55.0,male,trunk,vidir_molemax
+HAM_0005858,ISIC_0028879,nv,follow_up,55.0,male,back,vidir_molemax
+HAM_0007053,ISIC_0024487,nv,follow_up,40.0,female,lower extremity,vidir_molemax
+HAM_0001225,ISIC_0025977,nv,follow_up,25.0,female,trunk,vidir_molemax
+HAM_0002318,ISIC_0026797,nv,follow_up,50.0,male,upper extremity,vidir_molemax
+HAM_0006480,ISIC_0026536,nv,follow_up,55.0,female,lower extremity,vidir_molemax
+HAM_0000866,ISIC_0024480,nv,histo,60.0,male,back,rosendahl
+HAM_0004499,ISIC_0027331,nv,follow_up,40.0,male,neck,vidir_molemax
+HAM_0002260,ISIC_0028699,nv,follow_up,35.0,male,lower extremity,vidir_molemax
+HAM_0000469,ISIC_0025408,nv,follow_up,50.0,female,abdomen,vidir_molemax
+HAM_0000395,ISIC_0025421,nv,histo,40.0,male,upper extremity,vidir_modern
+HAM_0002172,ISIC_0024416,nv,histo,65.0,female,back,rosendahl
+HAM_0005590,ISIC_0024458,nv,histo,30.0,male,chest,vienna_dias
+HAM_0001498,ISIC_0027523,nv,consensus,30.0,female,abdomen,vidir_modern
+HAM_0005288,ISIC_0026354,nv,follow_up,60.0,male,trunk,vidir_molemax
+HAM_0003723,ISIC_0025742,nv,histo,60.0,female,ear,rosendahl
+HAM_0003883,ISIC_0029112,nv,follow_up,25.0,female,lower extremity,vidir_molemax
+HAM_0001525,ISIC_0025662,nv,histo,35.0,male,upper extremity,vienna_dias
+HAM_0007565,ISIC_0028241,nv,follow_up,70.0,male,trunk,vidir_molemax
+HAM_0003277,ISIC_0026890,nv,histo,30.0,male,upper extremity,vidir_modern
+HAM_0001468,ISIC_0024469,nv,follow_up,45.0,male,trunk,vidir_molemax
+HAM_0001959,ISIC_0027600,nv,follow_up,45.0,female,lower extremity,vidir_molemax
+HAM_0003740,ISIC_0026568,nv,follow_up,55.0,male,trunk,vidir_molemax
+HAM_0005427,ISIC_0028885,vasc,consensus,75.0,male,back,vidir_molemax
+HAM_0000415,ISIC_0025680,vasc,consensus,55.0,female,trunk,vidir_molemax
+HAM_0005155,ISIC_0025321,vasc,histo,85.0,male,lower extremity,vidir_modern
+HAM_0004409,ISIC_0027888,vasc,consensus,40.0,male,trunk,vidir_molemax
+HAM_0004765,ISIC_0025599,vasc,histo,15.0,male,face,vidir_modern
+HAM_0004413,ISIC_0026068,vasc,consensus,55.0,female,abdomen,vidir_molemax
+HAM_0005471,ISIC_0028146,vasc,histo,60.0,female,back,rosendahl
+HAM_0003771,ISIC_0026163,vasc,histo,50.0,female,hand,vidir_modern
+HAM_0005560,ISIC_0027269,vasc,consensus,60.0,female,trunk,vidir_molemax
+HAM_0007150,ISIC_0028680,vasc,consensus,45.0,female,trunk,vidir_molemax
+HAM_0002788,ISIC_0027563,vasc,consensus,70.0,male,lower extremity,vidir_molemax
+HAM_0003839,ISIC_0027983,vasc,histo,75.0,male,abdomen,vidir_modern
+HAM_0007118,ISIC_0027856,vasc,consensus,45.0,female,trunk,vidir_molemax
+HAM_0003771,ISIC_0025807,vasc,histo,50.0,female,hand,vidir_modern
+HAM_0006796,ISIC_0025707,vasc,consensus,35.0,male,trunk,vidir_molemax
+HAM_0006406,ISIC_0026336,vasc,consensus,50.0,male,trunk,vidir_molemax
+HAM_0006617,ISIC_0028163,vasc,histo,25.0,female,abdomen,vidir_modern
+HAM_0004877,ISIC_0027159,vasc,histo,85.0,female,upper extremity,rosendahl
+HAM_0007532,ISIC_0024662,vasc,consensus,75.0,male,trunk,vidir_molemax
+HAM_0003839,ISIC_0026693,vasc,histo,75.0,male,abdomen,vidir_modern
+HAM_0002218,ISIC_0025578,vasc,histo,5.0,male,back,vidir_modern
+HAM_0003829,ISIC_0026349,vasc,consensus,60.0,female,trunk,vidir_molemax
+HAM_0006617,ISIC_0024669,vasc,histo,25.0,female,abdomen,vidir_modern
+HAM_0004769,ISIC_0025250,vasc,consensus,30.0,male,scalp,vidir_molemax
+HAM_0007113,ISIC_0027522,vasc,consensus,55.0,male,abdomen,vidir_molemax
+HAM_0002610,ISIC_0026876,vasc,consensus,0.0,female,abdomen,vidir_modern
+HAM_0006280,ISIC_0027937,vasc,consensus,70.0,male,trunk,vidir_molemax
+HAM_0001860,ISIC_0027665,vasc,consensus,50.0,male,abdomen,vidir_molemax
+HAM_0002787,ISIC_0025425,vasc,consensus,50.0,male,trunk,vidir_molemax
+HAM_0000286,ISIC_0029099,vasc,consensus,70.0,female,abdomen,vidir_molemax
+HAM_0000845,ISIC_0025244,vasc,consensus,45.0,female,trunk,vidir_molemax
+HAM_0004943,ISIC_0027790,vasc,consensus,50.0,female,face,vidir_molemax
+HAM_0004257,ISIC_0025452,vasc,consensus,55.0,female,abdomen,vidir_molemax
+HAM_0006203,ISIC_0026456,vasc,histo,60.0,male,upper extremity,vidir_modern
+HAM_0004097,ISIC_0025677,vasc,consensus,50.0,female,abdomen,vidir_molemax
+HAM_0003873,ISIC_0024475,vasc,consensus,35.0,male,face,vidir_molemax
+HAM_0004542,ISIC_0027256,vasc,consensus,0.0,female,back,vidir_modern
+HAM_0005376,ISIC_0025606,vasc,consensus,55.0,male,scalp,vidir_molemax
+HAM_0007614,ISIC_0027672,vasc,histo,55.0,female,face,vidir_modern
+HAM_0005938,ISIC_0025596,vasc,consensus,45.0,female,abdomen,vidir_molemax
+HAM_0001537,ISIC_0026467,vasc,consensus,55.0,male,lower extremity,vidir_molemax
+HAM_0001780,ISIC_0024370,vasc,consensus,55.0,male,trunk,vidir_molemax
+HAM_0005215,ISIC_0028406,vasc,consensus,80.0,male,abdomen,vidir_molemax
+HAM_0000460,ISIC_0025197,vasc,consensus,50.0,female,abdomen,vidir_molemax
+HAM_0006291,ISIC_0026490,vasc,consensus,65.0,female,trunk,vidir_molemax
+HAM_0005245,ISIC_0024375,vasc,consensus,70.0,female,abdomen,vidir_molemax
+HAM_0002914,ISIC_0026092,vasc,histo,75.0,male,upper extremity,vidir_modern
+HAM_0006748,ISIC_0027210,vasc,consensus,30.0,female,lower extremity,vidir_modern
+HAM_0002914,ISIC_0024904,vasc,histo,75.0,male,upper extremity,vidir_modern
+HAM_0006138,ISIC_0026713,vasc,consensus,35.0,female,hand,vidir_molemax
+HAM_0005011,ISIC_0026393,vasc,consensus,80.0,male,trunk,vidir_molemax
+HAM_0002177,ISIC_0025612,vasc,consensus,45.0,female,neck,vidir_molemax
+HAM_0004542,ISIC_0024402,vasc,consensus,0.0,female,back,vidir_modern
+HAM_0007568,ISIC_0024867,vasc,consensus,75.0,male,trunk,vidir_molemax
+HAM_0004455,ISIC_0027385,vasc,histo,20.0,male,trunk,vidir_modern
+HAM_0006748,ISIC_0025924,vasc,consensus,30.0,female,lower extremity,vidir_modern
+HAM_0004877,ISIC_0028188,vasc,histo,85.0,female,upper extremity,rosendahl
+HAM_0001038,ISIC_0024706,vasc,consensus,50.0,male,trunk,vidir_molemax
+HAM_0005475,ISIC_0025628,vasc,consensus,80.0,male,abdomen,vidir_molemax
+HAM_0001566,ISIC_0024747,vasc,consensus,70.0,female,face,vidir_modern
