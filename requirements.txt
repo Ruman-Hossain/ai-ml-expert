@@ -11,3 +11,9 @@ notebook
 nbclient
 openpyxl
 ucimlrepo
+
+# Deep Learning (Phases 06-07)
+# CPU-only PyTorch build; install with:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
