@@ -24,3 +24,20 @@ nltk
 #              fails). Word2Vec is implemented from scratch with PyTorch instead (see
 #              08-track1-nlp/07_word2vec_from_scratch.ipynb). Try re-adding gensim once a
 #              compatible wheel is released, or on Python <=3.12.
+
+# Generative AI (Track 10)
+python-dotenv
+langchain
+langchain-community
+langchain-google-genai
+langchain-ollama
+langchain-huggingface
+google-genai
+sentence-transformers
+faiss-cpu
+pypdf
+fpdf2
+streamlit
+gradio
+# Ollama itself is a separate application (not pip-installable) - see
+# 10-track1-generative-ai/11_local_llms_with_ollama.ipynb for setup.
